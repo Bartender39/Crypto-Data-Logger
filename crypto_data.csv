@@ -1391,4 +1391,5 @@ Date,Time,Fear_Greed_Index,BTC_Price,BTC_Funding_Rate,BTC_Open_Interest,ETH_Pric
 2026-12-30,09:49:44,10,48794.0,Check Exchange,,1574.38,Check Exchange,,59.86,Check Exchange,
 2026-12-30,15:42:13,10,48874.0,Check Exchange,,1570.88,Check Exchange,,59.31,Check Exchange,
 2026-12-30,23:25:41,19,51183.0,Check Exchange,,1644.32,Check Exchange,,61.19,Check Exchange,
-2026-12-31,10:01:01,19,49702.0,Check Exchange,N/A,1610.75,Check Exchange,N/A,59.92,Check Exchange,N/A
+2026-12-31,10:01:01,19,49702.0,Check Exchange,,1610.75,Check Exchange,,59.92,Check Exchange,
+2026-12-31,15:37:15,19,49380.0,Check Exchange,N/A,1594.45,Check Exchange,N/A,59.95,Check Exchange,N/A
