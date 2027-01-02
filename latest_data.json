@@ -1,14 +1,14 @@
 {
   "Date": "2027-01-01",
-  "Time": "15:51:40",
-  "Fear_Greed_Index": "19",
-  "BTC_Price": 47569,
+  "Time": "23:13:25",
+  "Fear_Greed_Index": "12",
+  "BTC_Price": 46980,
   "BTC_Funding_Rate": "Check Exchange",
   "BTC_Open_Interest": "N/A",
-  "ETH_Price": 1563.58,
+  "ETH_Price": 1531.81,
   "ETH_Funding_Rate": "Check Exchange",
   "ETH_Open_Interest": "N/A",
-  "SOL_Price": 59.11,
+  "SOL_Price": 57.64,
   "SOL_Funding_Rate": "Check Exchange",
   "SOL_Open_Interest": "N/A"
 }
